@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔴 UT SUS — Thomas Heudebourg est ADMIS 🔴</title>
+<style>
+  :root{
+    --p1:#ff00cc; --p2:#00fff0; --p3:#fffb00; --p4:#7cff00;
+  }
+  *{box-sizing:border-box; cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"><text y="24" font-size="24">🗿</text></svg>') 16 16, auto;}
+  html,body{
+    margin:0; padding:0; min-height:100%;
+    font-family: "Comic Sans MS", "Comic Sans", cursive, sans-serif;
+    background: linear-gradient(-45deg, #ff00cc, #333399, #00fff0, #7cff00, #fffb00, #ff0055);
+    background-size: 400% 400%;
+    animation: bgshift 12s ease infinite;
+    overflow-x:hidden;
+    color:#fff;
+    text-shadow: 2px 2px 0 #000, -1px -1px 0 #000;
+  }
+  @keyframes bgshift{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+  }
+
+  .marquee-wrap{
+    background:#000; border-top:4px dashed var(--p3); border-bottom:4px dashed var(--p3);
+    padding:8px 0; overflow:hidden; white-space:nowrap;
+  }
+  .marquee{
+    display:inline-block; padding-left:100%;
+    animation: marquee 18s linear infinite;
+    font-weight:bold; font-size:1.3em; letter-spacing:1px;
+  }
+  @keyframes marquee{
+    0%{transform:translateX(0)}
+    100%{transform:translateX(-100%)}
+  }
+
+  h1.title{
+    text-align:center; font-size: clamp(2rem, 8vw, 4.5rem);
+    margin: 20px 10px 5px;
+    animation: rainbow 3s linear infinite, wiggle 1.2s ease-in-out infinite;
+    -webkit-text-stroke: 2px black;
+  }
+  @keyframes rainbow{
+    0%{color:#ff0040} 20%{color:#ff9900} 40%{color:#fffb00} 60%{color:#00ff66} 80%{color:#00b7ff} 100%{color:#ff0040}
+  }
+  @keyframes wiggle{
+    0%,100%{transform:rotate(-2deg) scale(1)}
+    50%{transform:rotate(2deg) scale(1.03)}
+  }
+
+  .subtitle{
+    text-align:center; font-size:1.2em; margin-bottom: 25px;
+  }
+  .blink{ animation: blink 1s step-start infinite; }
+  @keyframes blink{ 50%{opacity:0;} }
+
+  .stats-bar{
+    display:flex; flex-wrap:wrap; justify-content:center; gap:14px;
+    margin: 10px auto 30px; max-width: 900px; padding: 0 10px;
+  }
+  .stat{
+    background:rgba(0,0,0,0.6); border:3px solid var(--p3); border-radius:14px;
+    padding:10px 18px; font-weight:bold; text-align:center; min-width:130px;
+  }
+  .stat span{ display:block; font-size:1.6em; }
+
+  .grid{
+    display:grid; gap:20px; max-width:1100px; margin: 0 auto 40px;
+    grid-template-columns: repeat(auto-fit, minmax(230px,1fr));
+    padding: 0 16px;
+  }
+  .card{
+    background: rgba(0,0,0,0.65);
+    border: 4px solid var(--p1);
+    border-radius: 20px;
+    padding: 18px;
+    text-align:center;
+    transition: transform .2s ease, box-shadow .2s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .card:hover{
+    transform: scale(1.06) rotate(-1deg);
+    box-shadow: 0 0 25px var(--p2), 0 0 55px var(--p1);
+  }
+  .card .emoji{ font-size: 3.2em; display:block; margin-bottom:8px; }
+  .card h3{ margin:6px 0; font-size:1.4em; }
+  .card p.desc{ font-size:.95em; opacity:.9; min-height:40px;}
+  .card button{
+    margin-top:10px; padding:10px 16px; border:none; border-radius:30px;
+    font-weight:bold; font-size:1em; font-family:inherit;
+    background: linear-gradient(90deg, var(--p3), var(--p4));
+    color:#111; box-shadow: 0 4px 0 #333;
+  }
+  .card button:active{ transform: translateY(3px); box-shadow: 0 1px 0 #333; }
+  .output{
+    margin-top:10px; min-height:26px; font-weight:bold; color: var(--p3);
+    text-shadow: 1px 1px 0 #000;
+  }
+
+  .zone{
+    max-width:900px; margin: 40px auto; padding: 20px; text-align:center;
+    background: rgba(0,0,0,0.5); border-radius:20px; border:4px dashed var(--p2);
+  }
+  .zone h2{ font-size:1.8em; margin-top:0; }
+
+  #runaway{
+    position: relative;
+    display:inline-block;
+    padding:16px 28px; font-size:1.2em; font-weight:bold;
+    border:none; border-radius:40px; background: linear-gradient(90deg,#ff0055,#ff9900);
+    color:white; box-shadow:0 5px 0 #7a0030;
+  }
+  #runawayWrap{ position:relative; height:120px; }
+
+  #sigmaOut, #ttt67Out, #hajimiOut{
+    font-size:1.3em; margin-top:14px; min-height:30px;
+  }
+
+  .shake{ animation: shake .5s; }
+  @keyframes shake{
+    0%,100%{transform:translate(0,0)}
+    20%{transform:translate(-8px,4px)}
+    40%{transform:translate(8px,-4px)}
+    60%{transform:translate(-6px,-6px)}
+    80%{transform:translate(6px,6px)}
+  }
+
+  footer{
+    text-align:center; padding: 30px 10px 60px; font-size:1.1em; opacity:.9;
+  }
+
+  .floaters span{
+    position:fixed; top:-50px; font-size:2em; pointer-events:none; z-index:9999;
+    animation: fall linear forwards;
+  }
+  @keyframes fall{
+    to{ transform: translateY(110vh) rotate(360deg); opacity:0.3;}
+  }
+
+  #jumpscareOverlay{
+    display:none; position:fixed; inset:0; z-index:99999;
+    background:#000; color:#fff; align-items:center; justify-content:center;
+    text-align:center; font-size:10vw; flex-direction:column;
+  }
+  #jumpscareOverlay.show{ display:flex; }
+
+  .hero{
+    max-width: 820px; margin: 30px auto 10px; padding: 0 16px; text-align:center;
+  }
+  .seal{ font-size: 2.4em; letter-spacing: 10px; margin-bottom:6px; }
+
+  .letter{
+    background: repeating-linear-gradient(135deg, #1a1a1a, #1a1a1a 10px, #111 10px, #111 20px);
+    border: 6px solid #C51111;
+    border-radius: 18px;
+    padding: 26px 22px;
+    margin: 22px 0;
+    box-shadow: 0 0 0 6px #000, 0 0 30px #C51111;
+    position: relative;
+  }
+  .letter-seal{
+    font-weight:bold; font-size:1.3em; color:#ff4d4d;
+    border-bottom: 3px dashed #ff4d4d; padding-bottom:10px; margin-bottom:14px;
+  }
+  .letter-seal small{ color:#fff; opacity:.8; font-size:.55em; display:block; margin-top:4px; }
+  .letter-body{
+    text-align:left; font-size:1.05em; line-height:1.6; color:#fff;
+  }
+  .letter button{
+    margin-top:16px; padding:14px 22px; font-size:1.1em; font-weight:bold;
+    border:none; border-radius:30px; font-family:inherit;
+    background: linear-gradient(90deg,#C51111,#ff6a00); color:#fff;
+    box-shadow: 0 5px 0 #6e0a0a;
+  }
+  .letter button:active{ transform: translateY(3px); box-shadow: 0 1px 0 #6e0a0a; }
+
+  .verdict{
+    display:none; margin-top: 18px; padding: 16px; border-radius: 14px;
+    background:#000; border: 4px solid #ff0000; color:#ff3b3b;
+    font-size:1.4em; font-weight:bold; animation: pulse .6s ease infinite alternate;
+  }
+  .verdict.show{ display:block; }
+  @keyframes pulse{ from{ box-shadow:0 0 10px #ff0000; } to{ box-shadow:0 0 35px #ff0000; } }
+
+  #ejectionZone{
+    position: relative; height: 0; overflow: visible;
+  }
+  .crewmate-eject{
+    position: fixed; left: 50%; top: 45%; font-size: 4.5em;
+    z-index: 99998; pointer-events:none;
+    animation: ejectFly 2.4s cubic-bezier(.3,.7,.4,1) forwards;
+  }
+  @keyframes ejectFly{
+    0%{ transform: translate(-50%,-50%) rotate(0deg) scale(1); opacity:1; }
+    15%{ transform: translate(-50%,-40%) rotate(180deg) scale(1); }
+    100%{ transform: translate(140vw,-60vh) rotate(1080deg) scale(.6); opacity:0; }
+  }
+  .eject-caption{
+    position: fixed; left:0; right:0; top: 62%; text-align:center;
+    font-size: 1.6em; font-weight:bold; color:#fff; z-index:99998;
+    text-shadow: 2px 2px 0 #000;
+  }
+</style>
+</head>
+<body>
+
+<div class="marquee-wrap">
+  <div class="marquee">
+    🔴 THOMAS HEUDEBOURG EST ADMIS À UT SUS 🔴 &nbsp;&nbsp;&nbsp;
+    6️⃣7️⃣ 6️⃣7️⃣ 6️⃣7️⃣ &nbsp;&nbsp;&nbsp;
+    SUS LEVEL: OVER 9000 &nbsp;&nbsp;&nbsp;
+    MEWING... MAXXING... GRINDSET ACTIVÉ &nbsp;&nbsp;&nbsp;
+    69 NICE &nbsp;&nbsp;&nbsp;
+    TRALALERO TRALALA 🦈👟 &nbsp;&nbsp;&nbsp;
+    HAJIMI DÉTECTÉ 🐴 &nbsp;&nbsp;&nbsp;
+    SKIBIDI OHIO RIZZ FANUM TAX 🚽 &nbsp;&nbsp;&nbsp;
+    EMERGENCY MEETING POUR THOMAS 🔴 &nbsp;&nbsp;&nbsp;
+  </div>
+</div>
+
+<div class="hero">
+  <div class="seal">🔴🎓🔴</div>
+  <h1 class="title" style="font-size:clamp(1.6rem,7vw,3.2rem);">FÉLICITATIONS THOMAS HEUDEBOURG</h1>
+  <p class="subtitle">Tu es officiellement <span class="blink">ADMIS</span> à <strong>UT SUS</strong> — University of Sus 🔴🟦🟩</p>
+
+  <div class="letter" id="letterCard">
+    <div class="letter-seal">
+      🎓 UNIVERSITY OF SUS (UT SUS) 🎓
+      <small>Campus MIRA HQ — Faculté du Sussy Baka</small>
+    </div>
+    <p class="letter-body">
+      Cher <strong>Thomas Heudebourg</strong>,<br><br>
+      Le comité d'admission de <strong>UT SUS</strong> a l'honneur (et le sussy privilège) de t'informer
+      que ta candidature a été <strong>ACCEPTÉE</strong> pour la rentrée 6️⃣7️⃣/6️⃣9️⃣.<br><br>
+      Ton dossier a été jugé exceptionnellement <em>sigma</em>, et ton taux de rizz dépasse
+      largement la moyenne requise (67%). Le jury composé de Hajimi et de Tralalero Tralala
+      a voté <strong>à l'unanimité</strong> en ta faveur.<br><br>
+      Merci de te présenter en salle Electrical avant l'Emergency Meeting d'orientation.
+      N'oublie pas tes tasks. Et surtout... ne fais confiance à personne.
+    </p>
+    <button onclick="openLetter()">📜 OUVRIR MA LETTRE D'ADMISSION</button>
+    <div class="verdict" id="verdict"></div>
+  </div>
+
+  <div id="ejectionZone"></div>
+</div>
+
+<div class="stats-bar">
+  <div class="stat">RIZZ<span id="rizzVal">0</span></div>
+  <div class="stat">SIGMA%<span id="sigmaVal">67</span></div>
+  <div class="stat">IQ OHIO<span id="iqVal">-67</span></div>
+  <div class="stat">67 CLICKS<span id="clickVal">0</span></div>
+</div>
+
+<h2 style="text-align:center; margin: 10px 16px 0;">📚 PROGRAMME OFFICIEL DE UT SUS 📚</h2>
+<div class="grid">
+
+  <div class="card">
+    <span class="emoji">6️⃣7️⃣</span>
+    <h3>LE 67</h3>
+    <p class="desc">Clique tant que t'as pas atteint le vrai sens du 67. (personne l'a jamais atteint)</p>
+    <button onclick="do67()">SIX SEPT</button>
+    <div class="output" id="out67"></div>
+  </div>
+
+  <div class="card">
+    <span class="emoji">😏</span>
+    <h3>LE 69</h3>
+    <p class="desc">Un classique intemporel. Clique si t'es un vrai connaisseur.</p>
+    <button onclick="do69()">nice</button>
+    <div class="output" id="out69"></div>
+  </div>
+
+  <div class="card">
+    <span class="emoji">🗿</span>
+    <h3>SIGMA GRINDSET</h3>
+    <p class="desc">Génère une règle sigma aléatoire pour ta vie de winner.</p>
+    <button onclick="doSigma()">RÈGLE SIGMA</button>
+    <div class="output" id="outSigma"></div>
+  </div>
+
+  <div class="card">
+    <span class="emoji">🦈👟</span>
+    <h3>TRALALERO TRALALA (TTT)</h3>
+    <p class="desc">Le requin en baskets. Il a des choses à dire.</p>
+    <button onclick="doTTT()">TTT SPEAK</button>
+    <div class="output" id="outTTT"></div>
+  </div>
+
+  <div class="card">
+    <span class="emoji">🐴</span>
+    <h3>HAJIMI</h3>
+    <p class="desc">Personne ne sait vraiment ce qu'est Hajimi. Découvre sa sagesse.</p>
+    <button onclick="doHajimi()">INVOQUER HAJIMI</button>
+    <div class="output" id="outHajimi"></div>
+  </div>
+
+  <div class="card">
+    <span class="emoji">🚽</span>
+    <h3>TEST DE SKIBIDI-IQ</h3>
+    <p class="desc">Un test scientifique 100% certifié Ohio.</p>
+    <button onclick="doIQ()">PASSER LE TEST</button>
+    <div class="output" id="outIQ"></div>
+  </div>
+
+</div>
+
+<div class="zone">
+  <h2>🏃 LE BOUTON IMPOSSIBLE 🏃</h2>
+  <p>Essaie de cliquer dessus si t'es vraiment sigma.</p>
+  <div id="runawayWrap">
+    <button id="runaway" onmouseover="runAway(this)">CLIQUE-MOI 😈</button>
+  </div>
+  <p id="runawayMsg"></p>
+</div>
+
+<div class="zone">
+  <h2>🎁 GÉNÉRATEUR DE PHRASE BRAINROT ULTIME</h2>
+  <button onclick="megaBrainrot()" style="padding:14px 24px;font-size:1.1em;font-weight:bold;border:none;border-radius:30px;background:linear-gradient(90deg,var(--p1),var(--p2));color:#fff;box-shadow:0 5px 0 #333;">GÉNÉRER</button>
+  <div id="megaOut" style="font-size:1.4em; margin-top:16px; min-height:60px;"></div>
+</div>
+
+<footer>
+  UT SUS — fait avec 🗿🔥 pour Thomas Heudebourg — 100% certifié sigma, 0% certifié sérieux<br>
+  <small>aucun hajimi ni imposteur n'a été blessé pendant la création de ce site</small>
+</footer>
+
+<div id="jumpscareOverlay" onclick="this.classList.remove('show')">
+  <div id="jumpscareContent"></div>
+  <div style="font-size:1.2rem; margin-top:20px;">(clique pour fermer)</div>
+</div>
+
+<script>
+let rizz=0, clicks=0;
+function bump(el, val){ document.getElementById(el).innerText = val; }
+function shakeScreen(){
+  document.body.classList.remove('shake');
+  void document.body.offsetWidth;
+  document.body.classList.add('shake');
+}
+function floatEmoji(e){
+  const s = document.createElement('span');
+  s.textContent = e;
+  s.style.left = Math.random()*100+'vw';
+  s.style.animationDuration = (2+Math.random()*2)+'s';
+  const wrap = document.querySelector('.floaters') || (()=>{
+    const d=document.createElement('div'); d.className='floaters';
+    document.body.appendChild(d); return d;
+  })();
+  wrap.appendChild(s);
+  setTimeout(()=>s.remove(), 4000);
+}
+
+const sixSeven = [
+  "6... 7... 6... 7... personne sait pourquoi.",
+  "67 n'est ni pair ni impair, il est SIGMA.",
+  "Tu viens de dire 67. La police du swag arrive.",
+  "67 = 6 + 7 = équilibre parfait de l'univers.",
+  "Le sens du 67 se trouve à Ohio. Bon voyage.",
+  "67... c'est le nombre qui a brisé Internet en 2 secondes.",
+];
+function do67(){
+  clicks++; bump('clickVal', clicks);
+  rizz += 6+7; bump('rizzVal', rizz);
+  document.getElementById('out67').innerText = sixSeven[Math.floor(Math.random()*sixSeven.length)];
+  shakeScreen();
+  floatEmoji('6️⃣'); floatEmoji('7️⃣');
+}
+
+const sixNine = [
+  "69... nice.",
+  "69% sigma, 31% brainrot. Score parfait.",
+  "T'as cliqué. Respect éternel. nice.",
+  "69 est le seul nombre qu'on respecte ici.",
+];
+function do69(){
+  clicks++; bump('clickVal', clicks);
+  rizz += 69; bump('rizzVal', rizz);
+  document.getElementById('out69').innerText = sixNine[Math.floor(Math.random()*sixNine.length)];
+  floatEmoji('😏');
+}
+
+const sigmaRules = [
+  "Règle Sigma #1 : ne jamais expliquer ton grindset, juste le vivre.",
+  "Règle Sigma #2 : lève-toi à 4h du matin même si t'as rien à faire.",
+  "Règle Sigma #3 : un vrai sigma boit son café noir et son destin encore plus noir.",
+  "Règle Sigma #4 : ignore les looks bizarres, tu es déjà au sommet.",
+  "Règle Sigma #5 : le silence est ta réponse la plus alpha.",
+  "Règle Sigma #6 : dis '67' au bon moment, ça vaut 1000 rizz.",
+  "Règle Sigma #7 : Hajimi ne suit personne, Hajimi EST le chemin.",
+];
+function doSigma(){
+  const s = Math.min(100, 67 + Math.floor(Math.random()*33));
+  bump('sigmaVal', s);
+  document.getElementById('outSigma').innerText = sigmaRules[Math.floor(Math.random()*sigmaRules.length)];
+  floatEmoji('🗿');
+}
+
+const tttLines = [
+  "Tralalero Tralala, porco dio e porco Allah!",
+  "Un requin avec des Nike ne recule jamais.",
+  "TTT dit: seulement le turbo skibidi passera.",
+  "Tralala Tralalero approuve ton swag océanique.",
+  "Le requin a mis ses baskets. La légende continue.",
+];
+function doTTT(){
+  document.getElementById('outTTT').innerText = tttLines[Math.floor(Math.random()*tttLines.length)];
+  floatEmoji('🦈'); floatEmoji('👟');
+}
+
+const hajimiLines = [
+  "Hajimi a parlé. Personne n'a compris. C'est ça, la sagesse.",
+  "Hajimi te regarde depuis Ohio.",
+  "Hajimi n'existe pas, et pourtant il domine ce site.",
+  "Hajimi approuve ton niveau de brainrot.",
+  "Hajimi dit: 67 mène à tout, même à toi.",
+];
+function doHajimi(){
+  rizz += 42; bump('rizzVal', rizz);
+  document.getElementById('outHajimi').innerText = hajimiLines[Math.floor(Math.random()*hajimiLines.length)];
+  floatEmoji('🐴');
+}
+
+function doIQ(){
+  const iq = -67 - Math.floor(Math.random()*33);
+  bump('iqVal', iq);
+  document.getElementById('outIQ').innerText = "Résultat officiel: "+iq+" IQ Ohio. Diagnostic: SIGMA CONFIRMÉ.";
+  floatEmoji('🚽');
+}
+
+function runAway(btn){
+  const wrap = document.getElementById('runawayWrap');
+  const maxX = wrap.clientWidth - btn.clientWidth;
+  const maxY = wrap.clientHeight - btn.clientHeight;
+  const x = Math.max(0, Math.random()*maxX);
+  const y = Math.max(0, Math.random()*maxY);
+  btn.style.position='absolute';
+  btn.style.left = x+'px';
+  btn.style.top = y+'px';
+  document.getElementById('runawayMsg').innerText = "Trop lent. 67% des sigmas échouent ici.";
+}
+
+const megaParts1 = ["Ohio","Skibidi","Sigma","Fanum-tax","Rizz","Gyatt","Hajimi","Tralalero"];
+const megaParts2 = ["67","69","grindset","mewing","toilet","brainrot","maxxing","academy"];
+const megaParts3 = ["c'est over pour les non-sigma.","seul le vrai bro comprend.","personne n'est prêt pour ça.","c'est écrit dans les étoiles Ohio.","le rizz ne ment jamais."];
+function megaBrainrot(){
+  const p1 = megaParts1[Math.floor(Math.random()*megaParts1.length)];
+  const p2 = megaParts2[Math.floor(Math.random()*megaParts2.length)];
+  const p3 = megaParts3[Math.floor(Math.random()*megaParts3.length)];
+  document.getElementById('megaOut').innerText = `"${p1} ${p2}"... ${p3}`;
+  for(let i=0;i<8;i++){ setTimeout(()=>floatEmoji(['🗿','🚽','🦈','🐴','6️⃣','7️⃣','😏','🔥'][Math.floor(Math.random()*8)]), i*100); }
+  shakeScreen();
+}
+
+const verdictLines = [
+  "VERDICT: THOMAS HEUDEBOURG ÉTAIT... TROP SIGMA POUR ÊTRE REFUSÉ. 🔴",
+  "VERDICT: ADMISSION CONFIRMÉE. THOMAS HEUDEBOURG = SUS MAIS LÉGENDAIRE. 🔴",
+  "VERDICT: 4 TASKS COMPLÉTÉES SUR 4. THOMAS HEUDEBOURG EST ADMIS. 🔴",
+];
+function openLetter(){
+  const v = document.getElementById('verdict');
+  v.innerText = verdictLines[Math.floor(Math.random()*verdictLines.length)];
+  v.classList.add('show');
+  for(let i=0;i<20;i++){
+    setTimeout(()=>floatEmoji(['🔴','🟦','🟩','🎉','🗿','🎓'][Math.floor(Math.random()*6)]), i*80);
+  }
+  shakeScreen();
+  setTimeout(ejectionSequence, 1200);
+}
+
+function ejectionSequence(){
+  const zone = document.getElementById('ejectionZone');
+  const guy = document.createElement('div');
+  guy.className = 'crewmate-eject';
+  guy.textContent = '🔴';
+  zone.appendChild(guy);
+
+  const caption = document.createElement('div');
+  caption.className = 'eject-caption';
+  caption.innerText = 'Thomas Heudebourg a été éjecté... vers UT SUS. Bienvenue, sussy student.';
+  zone.appendChild(caption);
+
+  setTimeout(()=>{ guy.remove(); caption.remove(); }, 2600);
+}
+
+let jsCount = 0;
+document.addEventListener('click', ()=>{
+  jsCount++;
+  if(jsCount % 15 === 0){
+    const msgs = ["67 T'A EU 🗿","T'ES DEVENU SIGMA 🔥","HAJIMI T'OBSERVE 👀","TRALALERO APPROVED 🦈"];
+    document.getElementById('jumpscareContent').innerText = msgs[Math.floor(Math.random()*msgs.length)];
+    document.getElementById('jumpscareOverlay').classList.add('show');
+  }
+});
+</script>
+</body>
+</html>
